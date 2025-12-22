@@ -23,6 +23,9 @@
 ## ⚡ The Mission
 **SignUpVerify** solves the friction of user onboarding. Most registration flows are either too insecure or too complicated. This project provides a "plug-and-play" verification layer that handles **OTP generation**, **email handshakes**, and **database activation** in a single, secure cycle.
 
+## Check IT Out @ ->  https://ai.studio/apps/drive/1Nt63DxiHgZtfmB1N_0eHSHLYHK1vls8N?fullscreenApplet=true
+
+
 ## ✨ Key Capabilities
 * **Zero-Trust Validation:** Ensures no user enters your database without a verified token.
 * **Atomic Transactions:** Registration and verification are linked via secure, short-lived salts.
