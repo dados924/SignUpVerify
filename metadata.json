@@ -1,0 +1,7 @@
+{
+  "name": "SignUpVerify",
+  "description": "A high-performance cybersecurity verification suite that validates user credentials using advanced OSINT techniques and AI-driven deep thinking before they leave digital footprints.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
