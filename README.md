@@ -1,11 +1,11 @@
 # SignUpVerify
 
-> SignUpVerify | SOC-Grade OSINT Verification
+> SignUpVerify
 
 **[Live demo](https://signupverify.pages.dev)**: runs in the browser, nothing to install.
 
 ## What it is
-SignUpVerify | SOC-Grade OSINT Verification
+SignUpVerify
 
 ## Try it
 Open https://signupverify.pages.dev. No signup needed.
